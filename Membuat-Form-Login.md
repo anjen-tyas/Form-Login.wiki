@@ -26,3 +26,31 @@ Code diatas berfungsi untuk menset baseurlnya.
  
 ![2a](https://user-images.githubusercontent.com/62319995/87133247-3f052580-c2c1-11ea-9ee6-e3bb786abeb3.JPG)
 ![2b](https://user-images.githubusercontent.com/62319995/87133272-46c4ca00-c2c1-11ea-9758-edad6df89c53.JPG)
+Code diatas digunakan untuk membuat atau meload class database dan url.
+
+* Buka file routes.php dan merubah codingan menjadi seperti ini :
+
+![3](https://user-images.githubusercontent.com/62319995/87133521-a91dca80-c2c1-11ea-99a9-4828a5325392.JPG)
+Code diatas digunakan untuk menset controller mana yang akan dibaca pertama kali. dan disini yang akan dibaca pertama kali adalah "auth".
+
+* Buka file database.php dan merubah codingan menjadi seperti ini :
+ 
+![4](https://user-images.githubusercontent.com/62319995/87133697-e41ffe00-c2c1-11ea-8f29-0c731e10df09.JPG)
+Code diatas digunakan untuk mengoneksikan halaman kepada database.
+
+8. Setelah membuat konfigurasi pada framework codeigniter, maka langkah selanjutnya adalah membuat modelnya, yaitu dengan cara membuat file dengan nama "UserModel.php" pada folder /xampp/htdocs/login_ci/application/models/. dengan code sebagai berikut : 
+
+
+![5](https://user-images.githubusercontent.com/62319995/87133708-e71aee80-c2c1-11ea-859b-eee5dcf3d901.JPG)
+Fungsi get() diatas digunakan untuk melakukan query ke tabel user berdasarkan username yang diimput pada form login.
+
+9. Membuat controller Auth, dengan cara membuat file "Auth.php" pada folder /xampp/htdocs/login_ci/application/controller/ yang akan terbaca pertama kali saat halaman url dibuka : 
+
+![6](https://user-images.githubusercontent.com/62319995/87133715-eb470c00-c2c1-11ea-8622-57ceb65307ee.JPG)
+ 
+10. Membuat FORM LOGIN dengan cara membuat file "login.php" pada folder /xampp/htdocs/login_ci/application/views/. Tampilan login saya buat dengan memanfaatkan bootstrap SB-ADMIN-2 yang telah saya download, dengan sedikit penyesuaian sesuai dengan yang saya inginkan, sehingga hasilnya adalah seperti ini : 
+
+![login](https://user-images.githubusercontent.com/62319995/87134730-45949c80-c2c3-11ea-944b-a763f626ca1c.JPG)
+
+11. Membuat CORE dengan cara membuat file "MY_Controller.php" pada folder /xampp/htdocs/login_ci/application/core/ dengan codingan seperti ini : 
+
