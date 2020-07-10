@@ -54,3 +54,21 @@ Fungsi get() diatas digunakan untuk melakukan query ke tabel user berdasarkan us
 
 11. Membuat CORE dengan cara membuat file "MY_Controller.php" pada folder /xampp/htdocs/login_ci/application/core/ dengan codingan seperti ini : 
 
+![8](https://user-images.githubusercontent.com/62319995/87134992-a3c17f80-c2c3-11ea-9fcb-e1ca15ba90e1.JPG)
+
+12. Membuat Controller Page dengan cara membuat file "Page.php" pada folder /xampp/htdocs/login_ci/application/controller/ dengan codingan seperti ini :
+
+![9](https://user-images.githubusercontent.com/62319995/87135134-d8353b80-c2c3-11ea-8f55-62d5762a95bb.JPG)
+
+13. Membuat View Welcome dengan cara membuat file "Welcome.php" pada folder /xampp/htdocs/login_ci/application/views/ dengan codingan seperti ini :
+
+![10](https://user-images.githubusercontent.com/62319995/87135397-35c98800-c2c4-11ea-835e-4ac34a9bcb83.JPG)
+
+14. Membuat View Thanks dengan cara membuat file "Thanks.php" pada folder /xampp/htdocs/login_ci/application/views/ dengan codingan seperti ini :
+
+![11](https://user-images.githubusercontent.com/62319995/87135409-3b26d280-c2c4-11ea-8765-fb2697af3af2.JPG)
+
+
+Setelah melakukan langkah-langkah diatas maka hasil dari halaman form login yang telah saya buat adalah sebagai berikut : 
+
+* 
