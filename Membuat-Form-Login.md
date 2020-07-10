@@ -71,4 +71,18 @@ Fungsi get() diatas digunakan untuk melakukan query ke tabel user berdasarkan us
 
 Setelah melakukan langkah-langkah diatas maka hasil dari halaman form login yang telah saya buat adalah sebagai berikut : 
 
-* 
+* Jika Password tidak ada pada tabel user : 
+
+![pass salah](https://user-images.githubusercontent.com/62319995/87136052-21d25600-c2c5-11ea-8c19-a5f9dce0b98d.JPG)
+
+* Jika Username tidak ada pada tabel user : 
+
+![user salah](https://user-images.githubusercontent.com/62319995/87136077-272fa080-c2c5-11ea-93c9-8f22ca9fb53c.JPG)
+
+* Jika Password dan Username ada pada tabel user maka user akan berhasil masuk ke dalam halaman welcome page.
+
+![masuk](https://user-images.githubusercontent.com/62319995/87136035-1b43de80-c2c5-11ea-9f83-ab6e37ea4a17.JPG)
+
+* Thanks Page sebagai berikut : 
+
+![thanks](https://user-images.githubusercontent.com/62319995/87136062-2434b000-c2c5-11ea-8393-1fe3cb7aaef5.JPG)
