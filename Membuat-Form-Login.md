@@ -20,22 +20,26 @@
 * Buka file config.php dan merubah codingan menjadi seperti ini : 
 
 ![1](https://user-images.githubusercontent.com/62319995/87133138-1846ef00-c2c1-11ea-90b6-fc66d6d5a277.JPG)
+
 Code diatas berfungsi untuk menset baseurlnya.
 
 * Buka file autoload.php dan merubah codingan menjadi seperti ini : 
  
 ![2a](https://user-images.githubusercontent.com/62319995/87133247-3f052580-c2c1-11ea-9ee6-e3bb786abeb3.JPG)
 ![2b](https://user-images.githubusercontent.com/62319995/87133272-46c4ca00-c2c1-11ea-9758-edad6df89c53.JPG)
+
 Code diatas digunakan untuk membuat atau meload class database dan url.
 
 * Buka file routes.php dan merubah codingan menjadi seperti ini :
 
 ![3](https://user-images.githubusercontent.com/62319995/87133521-a91dca80-c2c1-11ea-99a9-4828a5325392.JPG)
+
 Code diatas digunakan untuk menset controller mana yang akan dibaca pertama kali. dan disini yang akan dibaca pertama kali adalah "auth".
 
 * Buka file database.php dan merubah codingan menjadi seperti ini :
  
 ![4](https://user-images.githubusercontent.com/62319995/87133697-e41ffe00-c2c1-11ea-8f29-0c731e10df09.JPG)
+
 Code diatas digunakan untuk mengoneksikan halaman kepada database.
 
 8. Setelah membuat konfigurasi pada framework codeigniter, maka langkah selanjutnya adalah membuat modelnya, yaitu dengan cara membuat file dengan nama "UserModel.php" pada folder /xampp/htdocs/login_ci/application/models/. dengan code sebagai berikut : 
