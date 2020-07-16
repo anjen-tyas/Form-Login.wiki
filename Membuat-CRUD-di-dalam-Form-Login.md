@@ -1,6 +1,6 @@
-##  Membuat Form Login dengan Codeigniter dan mysql ##
+##  Membuat menu CRUD dalam login form dengan Codeigniter dan mysql ##
 
-###   Langkah awal untuk membuat login form ini adalah menyiapkan : ### 
+###   Langkah awal untuk membuat menu CRUD ini adalah menyiapkan : ### 
 * Mendownload Codeigniter
 * Mendownload Bootstrap
 * Mendownload jQuery
@@ -28,22 +28,26 @@
 * Buka file config.php dan membuat codingan tetap menjadi seperti sebelumnya: 
 
 ![1](https://user-images.githubusercontent.com/62319995/87133138-1846ef00-c2c1-11ea-90b6-fc66d6d5a277.JPG)
+
 Code diatas berfungsi untuk menset baseurlnya.
 
 * Buka file autoload.php dan merubah codingan menjadi seperti ini : 
  
 ![1a](https://user-images.githubusercontent.com/62319995/87628830-fbe10180-c75b-11ea-8e73-7c849a0757d9.JPG)
 ![1b](https://user-images.githubusercontent.com/62319995/87628835-fe435b80-c75b-11ea-9386-1c40ebb6df6a.JPG)
+
 Code diatas digunakan untuk membuat atau meload class database, form dan url.
 
 * Buka file routes.php dan membuat codingan tetap menjadi seperti sebelumnya:
 
 ![3](https://user-images.githubusercontent.com/62319995/87133521-a91dca80-c2c1-11ea-99a9-4828a5325392.JPG)
+
 Code diatas digunakan untuk menset controller mana yang akan dibaca pertama kali. dan disini yang akan dibaca pertama kali adalah "auth".
 
 * Buka file database.php dan membuat codingan tetap menjadi seperti sebelumnya :
  
 ![4](https://user-images.githubusercontent.com/62319995/87133697-e41ffe00-c2c1-11ea-8f29-0c731e10df09.JPG)
+
 Code diatas digunakan untuk mengoneksikan halaman kepada database.
 
 2. Setelah membuat konfigurasi pada framework codeigniter, maka langkah selanjutnya adalah membuat modelnya, yaitu dengan cara membuat file dengan nama "SiswaModel.php" pada folder /xampp/htdocs/login_ci/application/models/. dengan code sebagai berikut : 
@@ -124,3 +128,19 @@ Untuk mengupdate data pada tabel, maka lakukan :
 * Setelah itu data akan berubah seperti di bawah ini : 
 
 ![11c](https://user-images.githubusercontent.com/62319995/87630947-92afbd00-c760-11ea-8fd5-4fd891d1f1ca.JPG)
+
+6. Menghapus Data atau Delete Data
+Untuk menghapus data dari tabel data siswa, maka lakukan : 
+* Klik icon berikut : 
+
+![12a](https://user-images.githubusercontent.com/62319995/87632227-1d91b700-c763-11ea-8a15-45dcc8e19807.JPG)
+
+* Setelah itu akan muncul alert atau notifikasi seperti di bawah ini : 
+
+![12b](https://user-images.githubusercontent.com/62319995/87632229-1e2a4d80-c763-11ea-9134-79db91d990ee.JPG)
+
+![12c](https://user-images.githubusercontent.com/62319995/87632217-19659980-c763-11ea-9b21-0e632172830d.JPG)
+
+* Setelah itu data akan berubah seperti di bawah ini : 
+
+![12d](https://user-images.githubusercontent.com/62319995/87632224-1bc7f380-c763-11ea-81c7-84628060c644.JPG)
